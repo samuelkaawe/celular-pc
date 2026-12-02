@@ -1,0 +1,34 @@
+CELULAR NO PC - versão 2
+========================
+
+COMPILAR (GitHub)
+1. Suba TODO o conteúdo desta pasta para um repositório (a pasta .github precisa ir junto).
+2. Aba Actions > espere o build > baixe CelularNoPC-apk (celular) e CelularNoPC-exe (PC).
+
+CONECTAR POR USB (recomendado)
+1. No celular: Configurações > Opções do desenvolvedor > Depuração USB (ligar). Instale o APK.
+2. Cabo USB, no PC escolha "USB (cabo, automático)" e clique em "Conectar por USB".
+3. Toque em "Permitir" (depuração) e depois em "Começar agora" (captura de tela) no celular.
+   O programa liga sozinho a Acessibilidade, a sobreposição e abre o app.
+
+CONECTAR POR WI-FI
+Abra o app, passos 1 e 2, digite no PC o IP mostrado no celular (mesma rede).
+Dica: USB tethering (compartilhar internet por USB) também funciona: use o IP "rndis0".
+
+MODO PC (estilo DeX)
+F12 ou botão "Entrar no Modo PC": barra com menu Apps (todos os apps do celular, com busca),
+Voltar/Início/Recentes, apps fixados (botão direito no app > Fixar), bateria, relógio e volume.
+"Paisagem" deixa o celular em modo horizontal. Marque "Entrar no Modo PC ao conectar" para ser automático.
+
+MAPEAMENTO (jogos)
+1. Conecte, escolha/crie um perfil e clique em "Editar mapeamento".
+2. "+ Botão": clique no ponto da tela e aperte a tecla / botão do mouse / roda / botão do controle.
+   "+ Joystick": WASD + analógico esquerdo. "+ Câmera": mouse + analógico direito.
+   Arraste para mover, roda do mouse muda o tamanho, botão direito = trocar tecla, ação do Android ou remover.
+3. Clique em "Jogar com mapeamento" (F10). Com Câmera, o mouse fica preso; F10 solta.
+Os perfis ficam salvos em %APPDATA%\CelularNoPC\perfis.json.
+
+LIMITES
+- Telas protegidas (banco, DRM) aparecem pretas.
+- Samsung DeX de verdade é recurso do sistema; aqui o Modo PC é uma simulação feita pelo app.
+- Controle: Xbox/XInput.

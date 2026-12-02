@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Celular no PC</string>
+    <string name="accessibility_description">Permite que o mouse e o teclado do PC toquem, deslizem e digitem neste celular. Os comandos só são executados enquanto você estiver conectado ao seu PC.</string>
+</resources>
